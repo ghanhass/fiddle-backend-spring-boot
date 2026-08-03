@@ -1,10 +1,10 @@
-package com.example.java_spring_boot_backend_2;
+package com.example.java_spring_boot_backend;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class JavaSpringBootBackend2ApplicationTests {
+class JavaSpringBootBackendApplicationTests {
 
 	@Test
 	void contextLoads() {
