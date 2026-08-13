@@ -49,7 +49,7 @@ public class FiddleController {
             return ResponseEntity.status(HttpStatus.OK).body(response);
         }
         catch (Exception e){
-            response = new ResponseDto(null, "error", null);
+            response = new ResponseDto(null, e.getMessage(), null);
             return ResponseEntity.status(HttpStatus.EXPECTATION_FAILED).body(response);
         }
 
