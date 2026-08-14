@@ -10,6 +10,7 @@ import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.Optional;
 
 @Service
 @Slf4j
@@ -19,9 +20,10 @@ public class FiddleServiceImpl implements FiddleService {
     FiddleRepository fiddleRepository;
 
     @Override
-    public FiddleDto getFiddle(Long id) {
-        FiddleDto fiddle = new FiddleDto(fiddleRepository.findById(id).get());
-        return fiddle;
+    public Optional<FiddleData> getFiddle(Long id) {
+        Optional<FiddleData> fiddleOptional = fiddleRepository.findById(id);
+
+        return fiddleOptional;
     }
 
     @Override
