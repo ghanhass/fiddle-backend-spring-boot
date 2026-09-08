@@ -6,14 +6,16 @@ import lombok.Setter;
 @Getter
 @Setter
 public class ResponseDto {
-    public ResponseDto(Object result, String message, Integer total, Boolean success){
+    public ResponseDto(Object result, String message, long total, Boolean success, PageDto page){
         this.result = result;
         this.message = message;
         this.total = total;
         this.success = success;
+        this.page = page;
     }
     private Object result;
     private String message;
-    private Integer total;
+    private long total;
     private Boolean success;
+    private PageDto page;
 }

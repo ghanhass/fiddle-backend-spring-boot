@@ -2,6 +2,7 @@ package com.example.java_spring_boot_backend.dto;
 
 
 import com.example.java_spring_boot_backend.models.FiddleData;
+import com.fasterxml.jackson.annotation.JsonProperty;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
@@ -62,6 +63,7 @@ public class FiddleDto {
 
     private String mobileLayout;
     private Integer iframeResizeValue;
+    @JsonProperty("isMobileMode")
     private boolean isMobileMode;
     private long createdAt;
     private String appMode;
