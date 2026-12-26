@@ -27,6 +27,11 @@ public class FiddleController {
     @Autowired
     FiddleService fiddleService;
 
+    @RequestMapping(method = RequestMethod.GET, params = "/health")
+    public ResponseEntity<String> healthCall(){
+        return ResponseEntity.status(HttpStatus.OK).body("ok");
+    }
+
     @RequestMapping(method = RequestMethod.GET)
     public ResponseEntity<ResponseDto> getFiddleList(@RequestParam(value = "page")Integer pageNumber){
         ResponseDto response;
